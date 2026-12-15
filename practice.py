@@ -493,7 +493,80 @@ print("square root of " + str(num) + " : " + str(num**0.5))
 #     print()
 #     for j in range(1,i+1):
 #         print(i,end='')         
-# 
 
-for i in range(1, 6):
-     print(*[i] * i, sep=" ")      
+                                        ###STRING ###
+
+        #Create a string variable name with your full name. Print:
+        #The first character
+        #The last character
+        #The length of the string
+
+#name = "jimit kumar"
+#print(name[0])
+#print(name[10])
+#print(len(name))
+
+                #       Concatenate two strings: "Hello" and "World" with a space in between.
+
+#print("hello"+" "+"world")
+
+#a = "hello"
+#b = "world"
+#print(a+" "+b)
+
+                #       Given text = "Python Programming", do the following:
+                #       Print the first 6 characters
+                #       Print the last 6 characters
+                #       Print every second character from the string
+                #       Reverse the string text using slicing.
+
+#text = "Python Programming" 
+#print(text[0:6])
+#print(text[-6:])           
+#print(text[::2])    
+#print(text[::-1])
+
+                #       Take the string "  i love python programming  " and:
+                #       Remove extra spaces from both ends
+                #       Convert it to title case
+                #       Count how many times "o" appears
+
+#string = "  i  love  python  programming  "
+#print(string.strip())
+#print(string.title())
+#print(string.count("o"))
+
+                #       Check if the string "123abc" is alphanumeric.
+
+#string = "123abc"
+#print(string.isalnum())
+
+                #       Using format(), create a sentence:
+                #       "My name is John and I am 25 years old."
+                #       by passing "John" and 25 as variables.
+                #       Do the same using f-strings.
+#name = "john"
+#age = "25"
+#print("my name is {} and i am {} years old".format(name,age))
+#print(f"my name is {name} and i am {age} years old")
+
+                #       Given sentence = "Coding in Python is fun", replace "fun" with "awesome" and print it.
+                #       Find the index of the word "Python" in sentence.
+                #       Convert the entire sentence to uppercase and print it.
+
+#sent = "coding in python is fun "
+#New_sent = sent.replace("fun","awesome")
+#print(sent.replace("fun", "awesome"))
+#print(sent.upper())
+#print(sent.index("python"))
+#print(New_sent)
+
+                #       Write a program that counts how many vowels are in a given string.
+
+str = "coding in pthon is fun "
+sum = 0
+vowels = ['a','e','i','o','u']
+for char in str.lower():
+    if(char in vowels):
+        sum+=1
+        print(sum)
