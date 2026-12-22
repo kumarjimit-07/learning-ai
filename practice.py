@@ -563,10 +563,46 @@ print("square root of " + str(num) + " : " + str(num**0.5))
 
                 #       Write a program that counts how many vowels are in a given string.
 
-str = "coding in pthon is fun "
-sum = 0
-vowels = ['a','e','i','o','u']
-for char in str.lower():
-    if(char in vowels):
-        sum+=1
-        print(sum)
+#str = "coding in pthon is fun "
+#sum = 0
+#vowels = ['a','e','i','o','u']
+#for char in str.lower():
+#    if(char in vowels):
+#        sum+=1
+#        print(sum)
+
+                #               #### FUNCTION ###
+                
+                #       Write a function greet() that prints "Hello, Python Learner!" when called.                
+#def greet():
+#    print("Hello , Python Learner ! ")
+#greet()                
+
+                #       Write a function square(num) that returns the square of a given number. Test it with different numbers.
+
+#def square(num):
+#    sqr = num*num
+#    return sqr
+#print(square(4))
+
+                #       Write a function full_name(first, last) that takes first name and last name as parameters and returns a single string in the format "First Last".
+
+#def full_name(first,last):
+#        #new_name = str(first + last)
+#        return f"{first} {last}"
+#print(full_name("jimit" , "kumar"))
+
+                #       Write a function calculate_area(length, width=10) that returns the area of a rectangle. Test it by calling the function with:
+                #Both length and width
+                #Only length (use default width)
+#def area(length , width):
+#    area = length * width
+#    return area
+#print(area(2 , 4))
+#
+#def area(length , width = 10):
+#    area = length * width
+#    return area
+#print(area(2))
+
+                #       Write a lambda function that adds two numbers and test it.
